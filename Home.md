@@ -9,7 +9,7 @@ If you are off grid in a cabinet, where you live, you may have a generator to co
 But if you need to power an unattended instrument all year long from solar power, you need to be able to buffer the energy for weeks of bad weather. Even for just powering as less as a Raspberry Pi zero, requiring only 100mA, the steady power requirement of 2.4Ah a day is able to drain a fully charged 100Ah battery to it's cut-off at 50% in 20 days. Far less, if you were not able to charge the battery to 100% before the bad weather period. 
 
 So it becomes important to be able to harvest as much of the scarce energy a panel will provide, when it is permanently shaded.
-And it even becomes more important not to waste that scarfs and energy in powering the solar charge controller...
+And it even becomes more important not to waste that scarce energy in powering the solar charge controller...
 
 # FAQ
 
